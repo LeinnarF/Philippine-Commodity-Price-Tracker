@@ -31699,3 +31699,53 @@ date,commodity_group,commodity,unit,price_prevailing,source_url
 2026-12-02,Vegetables,White Corn,kg,105.75,https://www.da.gov.ph/wp-content/uploads/2026/12/Daily-Price-Index-December-2-2026.pdf
 2026-12-02,Vegetables,White Potato,kg,156.72,https://www.da.gov.ph/wp-content/uploads/2026/12/Daily-Price-Index-December-2-2026.pdf
 2026-12-02,Vegetables,Yellow Corn,kg,89.82,https://www.da.gov.ph/wp-content/uploads/2026/12/Daily-Price-Index-December-2-2026.pdf
+2026-12-03,Basic Goods,Brown Sugar,kg,71.89,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Basic Goods,Chicken Egg (Medium White),piece,8.16,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Basic Goods,Cooking Oil (Coconut),bottle (1L),149.53,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Basic Goods,Cooking Oil (Palm),bottle (1L),99.18,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Basic Goods,Iodized Salt,kg,44.61,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Basic Goods,Refined Sugar,kg,80.61,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Basic Goods,Rock Salt,kg,24.0,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Basic Goods,Washed Sugar,kg,75.14,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fish,Bangus (Large),kg,265.66,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fish,Bangus (Medium),kg,239.51,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fish,Galunggong (Local),kg,305.67,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fish,Sardines (Tamban),kg,208.33,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fish,Tilapia,kg,158.09,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Avocado,kg,439.09,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Banana (Lakatan),kg,94.38,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Banana (Latundan),kg,77.63,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Banana (Saba),kg,66.69,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Mango (Carabao),kg,244.53,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Melon,kg,105.28,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Papaya,kg,83.98,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Pomelo,kg,185.88,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Fruits,Watermelon,kg,79.04,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Meat and Poultry,Beef Brisket,kg,450.0,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Meat and Poultry,Beef Rump,kg,509.17,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Meat and Poultry,Pork Belly (Liempo),kg,369.22,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Meat and Poultry,Pork Kasim (Picnic Shoulder),kg,309.04,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Meat and Poultry,Pork Pigue (Hind Leg / Ham),kg,307.84,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Meat and Poultry,Whole Chicken,kg,196.26,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Rice,Premium Rice,kg,54.84,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Rice,Regular Milled Rice,kg,45.68,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Rice,Well Milled Rice,kg,49.77,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Spices and Condiments,Calamansi,kg,136.09,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Spices and Condiments,Garlic (Imported),kg,149.9,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Spices and Condiments,Garlic (Native),kg,407.5,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Spices and Condiments,Ginger,kg,182.62,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Spices and Condiments,Red Onion,kg,153.9,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Ampalaya (Bitter Gourd),kg,90.5,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Bell Pepper (Green),kg,222.0,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Bell Pepper (Red),kg,200.62,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Cabbage (Rare Ball),kg,87.78,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Cabbage (Scorpio),kg,84.0,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Cabbage (Wonder Ball),kg,81.75,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Carrots,kg,132.62,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Eggplant,kg,87.65,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Native Pechay,bundle,84.65,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Squash,kg,59.76,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Tomato,kg,88.85,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,White Corn,kg,105.31,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,White Potato,kg,155.0,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
+2026-12-03,Vegetables,Yellow Corn,kg,91.14,https://www.da.gov.ph/wp-content/uploads/2026/12/December-3-2026-DPI-AFC-1.pdf
