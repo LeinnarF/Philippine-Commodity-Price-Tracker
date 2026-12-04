@@ -71,3 +71,4 @@ run_20261112_064703,2026-11-12 14:47:03,cli,SUCCESS,2026-11-11,2,2,100,20.65,Suc
 47046586638,2026-12-03 13:59:27,schedule,NO_NEW_DATA,2026-12-02,1,0,0,17.57,Evaluated 1 candidate dates (2026-12-03 to 2026-12-03). No new bulletins published on DA portal yet.
 47150600439,2026-12-04 00:27:01,schedule,SUCCESS,2026-12-03,1,1,50,8.02,Successfully ingested 1 new bulletin(s) with 50 records in-memory. Panel updated to 2026-12-03.
 47283203142,2026-12-04 14:41:08,schedule,SUCCESS,2026-12-04,1,2,100,18.3,Successfully ingested 2 new bulletin(s) with 100 records in-memory. Panel updated to 2026-12-04.
+47433166606,2026-12-05 05:55:13,schedule,SUCCESS,2026-12-04,2,1,50,11.38,Successfully ingested 1 new bulletin(s) with 50 records in-memory. Panel updated to 2026-12-04.
