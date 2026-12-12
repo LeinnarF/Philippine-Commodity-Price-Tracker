@@ -86,3 +86,4 @@ run_20261112_064703,2026-11-12 14:47:03,cli,SUCCESS,2026-11-11,2,2,100,20.65,Suc
 48733175915,2026-12-11 15:03:40,schedule,SUCCESS,2026-12-11,1,1,50,10.36,Successfully ingested 1 new bulletin(s) with 50 records in-memory. Panel updated to 2026-12-11.
 48891542428,2026-12-12 06:43:27,schedule,SUCCESS,2026-12-11,2,1,50,12.35,Successfully ingested 1 new bulletin(s) with 50 records in-memory. Panel updated to 2026-12-11.
 48944558078,2026-12-12 15:00:28,schedule,SUCCESS,2026-12-12,1,1,50,11.28,Successfully ingested 1 new bulletin(s) with 50 records in-memory. Panel updated to 2026-12-12.
+49028032639,2026-12-13 05:24:03,schedule,NO_NEW_DATA,2026-12-12,2,0,0,18.48,Dataset is already up to date (2026-12-12). Checked 2 provisional DPI-AFC bulletin(s); no finalized Daily-Price-Index replacement published yet.
